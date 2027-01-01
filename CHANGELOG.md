@@ -1,6 +1,22 @@
 # Changelog
 
 ## 1.0.1 (beta) — roles, interactive tasks, cameras
+Redo (same version number, 2027-01-01): auto-updater fixed. From 1.0.0
+the update prompt never appeared for Davi. Causes in the old code: it
+checked the manifest exactly once (a CDN-cached old manifest or a network
+not ready yet hid the update for the whole session), it could show the
+prompt while the loading overlay was up so the title screen replaced it
+unanswered and it never asked again, state was shared between threads
+without volatile, and every error was swallowed silently. Now the check
+is cache-busted and retried with backoff, the prompt only opens on a
+stable title screen with no overlay and is re-asked if replaced, state is
+volatile, config URLs are migrated, and failures are logged. Because the
+installed 1.0.0 updater is broken, Davi installs this fixed 1.0.1
+manually once (Gmail zip); future updates prompt automatically.
+Verified in redo: build, logic tests 49/49 (incl. version compare,
+manifest parse, prompt decision, cache-bust, config migration, retry
+delays), server smoke. Graphical client not opened.
+
 Fixes from Davi's 1.0.0 graphical test:
 - Ship rebuilt Skeld-like: 14 named rooms with signs (outside, inside,
   far wall), distinct colors/floors and furniture per room. Electrical
@@ -35,8 +51,9 @@ New:
 - HUD GUI: role + ability, tasks, progress bar, alive count, meeting
   timer, kill/sabotage cooldowns, prompts for what to do now.
 
-Verified: builds/loads on Minecraft 26.4.1 + Fabric; logic tests 29/29
-(fair voting simulation, no auto-report, pacing, timing); server smoke.
+Verified: builds/loads on Minecraft 26.4.1 + Fabric; logic tests
+(fair voting simulation, no auto-report, pacing, timing, updater);
+server smoke.
 Needs Davi's graphical test: room look/signs, animations + held items,
 HUD, role reveal, vents, minigame feel, bot behavior, performance.
 
