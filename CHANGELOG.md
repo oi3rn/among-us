@@ -1,5 +1,81 @@
 # Changelog
 
+## 1.0.5 (beta) — direct buttons, new roles, realistic lobby
+Big update from Davi's 1.0.4 test:
+- GUI like the original + responsive everywhere (meeting tablet,
+  lobby, settings, map, abilities): dark tablet, colored crewmate
+  cards with beans/hats, chat panel, timer, Skip/Vote. Nothing
+  overlaps or leaves the screen at any GUI scale.
+- ABILITY button uses your power DIRECTLY, no GUI. SABOTAGE button
+  cycles+arms each press (doors remote ALL, rest physical).
+  Shapeshifter cycles disguise color each press.
+- MAP is a HUD overlay (M toggles): you keep moving, no GUI screen.
+- START button in your hotbar (and physical lobby table): no
+  command needed. Lobby settings/customize are OPTIONAL — no forced
+  GUI while bots join.
+- Impostor hotbar order: KILL, SABOTAGE, VENT, ABILITY, USE,
+  REPORT, MAP, TABLET.
+- Noisemaker REMOVED. New roles: Alchemist (glow-mark), Lookout
+  (watch on HUD), Escapist (dash+vanish), Grenadier (flash),
+  Lovers (survive together), Executioner (get target ejected),
+  Arsonist (douse 3, ignite). All roles improved: clearer HUD
+  explanations, balanced cooldowns, bot use. 22 special roles.
+- Bots have person names (Lucas, Maria, Pedro...) that change every
+  game; color shown separately. Lobby is alive: bots chat, ready
+  up, change hat/color, sometimes leave and rejoin.
+- Meeting chat like real players: short casual messages, slang,
+  personalities, memory of rooms/events, typing indicator, colored
+  chat bubbles, quick-chat. Voting improved: change your vote,
+  votes-cast counter, readable tally, reporter can vote, early
+  finish when everyone voted.
+- Ejecting an innocent no longer ends the match. Kill cutscene only
+  for killer/victim; kill animations fixed (range + backup trigger,
+  /animtest kill). Ejection is a full 3D cutscene: third-person
+  camera to the airlock, bean spinning into space, verdict.
+- Crewmate skins fixed: exact Among Us colors, shaded suit, glass
+  visor, backpack; hats audited — halo is GOLDEN now.
+- Windows redesigned: continuous glass with steel pillars, real
+  space outside, no repeating star tiles; dark ship signs with
+  glowing text.
+- Doorways always clear (no blocks in the middle of doors);
+  HUD panels fit the screen at any GUI scale.
+
+Surprises:
+- NEW: at 50% crew tasks the Cafeteria throws a DISCO PARTY —
+  confetti, music notes and the bots dance.
+- Golden mini crewmate with a crown still hides aboard; click it
+  for confetti and your pet turns golden with a crown.
+- Visual task effects: scan beam, weapons lasers, shields hex
+  glow, trash chute dump.
+
+## 1.0.4 (beta) — GUI redo (same version): like the original
+Fixes from Davi's 1.0.4 test:
+- Config/settings GUI was unusable ("bugado o tamanho das coisas")
+  and the meeting tablet was huge/overlapping with cut-off header.
+  ALL screens redone responsive + scrollable at any GUI scale:
+  meeting tablet, lobby, match settings, ship map, abilities.
+  Nothing overlaps or leaves the screen; narrow screens stack the
+  discussion chat below the cards.
+- GUI redesigned like the original Among Us ("feio... que nem o
+  original"): dark tablet frame with screws, red meeting header
+  with timer pill, colored crewmate cards with bean icons and hats,
+  discussion chat panel on the right, Skip/Vote footer, green lobby
+  with bean preview and color/hat cards, settings rows with -/+,
+  blue map tablet, colored ability cards. No plain grey Minecraft
+  buttons anywhere.
+- Ejecting an innocent no longer ends the match ("partida acabando
+  assim que vota alguem mesmo que ino"): the match only ends for a
+  Jester ejection, the last impostor ejected, or impostor parity.
+- Kill cutscene third-person only for the killer and the victim
+  ("toda vez que alguem morre eu fico em 3 pessoa mesmo n sendo eu
+  que matei"): bystanders stay in first person and in control.
+
+Surprises:
+- Golden mini crewmate with a crown hides aboard every game;
+  click it for confetti and your pet turns golden with a crown.
+- Visual task effects: medbay scan beam, weapons lasers, shields
+  hex glow, trash chute dump.
+
 ## 1.0.4 (beta) — ejection, Skeld blocks, lobby, settings, 10 new roles
 Fixes from Davi's 1.0.3 test:
 - Ejection animation after voting: the ejected crewmate is thrown out
