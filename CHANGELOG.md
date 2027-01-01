@@ -1,5 +1,46 @@
 # Changelog
 
+## 1.0.3 (beta) — playable again: buttons in inventory, ship map, pets
+Fixes from Davi's 1.0.2 test ("n da para jogar"):
+- Bean body no longer drags/pushes the player: pure-visual avatar with
+  no collision/push/gravity/nameplate, exact frame sync to the player,
+  vanilla skin model fully hidden in a match (no green skin over bean).
+- Bots reliably join in the sky ship; no vanilla mobs spawn or stay
+  inside/around the ship during a match (load prevention + cleanup).
+- Emergency button is a proper round table with the red button under
+  a glass dome, not a flat slab.
+- No carried task items for anyone (impostor spawns with NO task
+  items): hotbar holds ONLY action buttons — USE, REPORT, MAP,
+  ABILITY, TABLET, plus KILL/SABOTAGE/VENT for the impostor — with
+  live cooldown labels. Task tools appear only in hand animations.
+- Side/HUD buttons work: clickable ability screen (G) plus reliable
+  non-conflicting keybinds with labels and click feedback
+  (Z kill, V vent, R report, U use, M map, G abilities, H HUD).
+- Sabotage button in the hotbar/GUI/map: doors close ALL at once
+  remotely; lights/comms/reactor/oxygen/seismic mark the destination
+  and must be done physically at the panel.
+- Bots 300% smarter: flee knives and suspects, group up, remember
+  last seen, check cameras/admin/vitals, spot fake tasks/vents, react
+  to bodies, press emergency when suspicion is overwhelming, cautious
+  in the dark.
+- Meeting tablet typing fixed: typed text and focus survive server
+  updates, Enter sends, quick-chat buttons (Where?/Sus!/Trust/Skip?).
+- Rooms vastly more decorated: furniture, wall panels, pipes, lights,
+  floor patterns/runners, plants, crates, consoles, shelves, ceiling
+  beams, room-specific clutter in Skeld colors. No plain empty rooms.
+- Shapeshifter reveal/shift is a color morph with a poof — no mouth.
+- Kill animation: third-person cutscene camera showing both
+  crewmates like normal Among Us (varied strikes, body falls with
+  bone, sound), then back to first person. Bots visibly strike too.
+  Still no auto-report.
+
+New:
+- Ship map GUI (MAP button / M): Skeld layout, room names, your
+  position, task markers, sabotage markers, admin occupancy dots
+  only in Admin, impostor sabotage selection from the map.
+- Pets: a mini crewmate pet follows you and every bot (/pet toggles).
+- Something new is aboard... keep your eyes open. ✨
+
 ## 1.0.2 (beta) — wide Skeld, tablet voting, hats, sabotages
 Fixes from Davi's 1.0.1 test:
 - Ship rebuilt wide and faithful to The Skeld (1.6x scale, 5-7 block
