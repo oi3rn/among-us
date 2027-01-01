@@ -7,7 +7,13 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.5 beta (2027-01-01). Direct ability/sabotage buttons (no GUI),
+1.0.6 beta (2027-01-01). Doorway bot routing + nearest-2 sabotage
+fixers (Security pile-up fix), gamer-nick bot names, unique colors,
+no HUD side buttons, pressable emergency table, /endmatch, yellow
+exclamation task markers, prettier rooms, wiki-audited tasks,
+rainbow-trail surprise. Manual javac + LogicTest 195/195;
+graphical client NOT opened.
+Previous: 1.0.5 beta (2027-01-01). Direct ability/sabotage buttons (no GUI),
 map HUD overlay, START button + optional lobby settings, impostor
 hotbar order KILL/SABOTAGE/VENT/ABILITY/USE/REPORT/MAP/TABLET,
 Noisemaker removed, 7 new roles (Alchemist/Lookout/Escapist/
