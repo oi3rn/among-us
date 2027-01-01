@@ -1,6 +1,6 @@
 {
   "version": "1.0.3",
   "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.3/among-us-1.0.3.jar",
-  "sha256": "aaf1ec0321dc5690c995259d96253296a7461cf263f1c0ee39630da455787405",
-  "notes": "Among Us 1.0.3 beta: buttons in inventory, ship map, pets, smarter bots, kill cutscene. Something new is aboard."
+  "sha256": "4b54bffbc30c9c97797bd18c589d0b3b4fe12cc42ad810951b502d0d1c55a96a",
+  "notes": "Among Us 1.0.3 beta (crash fix): buttons in inventory, ship map, pets, smarter bots, kill cutscene. Something new is aboard."
 }
