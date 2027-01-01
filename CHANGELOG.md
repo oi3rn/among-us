@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.3 (beta) — crash fix redo (same version)
+- Fixed client crash on launch: MapPayload and ScreenPayload were
+  never registered, so registering their client receivers threw
+  IllegalArgumentException ("no payload type registered among_us:map").
+  All 7 payloads are now registered in common init (5 clientbound:
+  anim/hud/meeting/map/screen; 2 serverbound: vote/ability) before
+  any receiver. Payload registration audit added to checks.
+
 ## 1.0.3 (beta) — playable again: buttons in inventory, ship map, pets
 Fixes from Davi's 1.0.2 test ("n da para jogar"):
 - Bean body no longer drags/pushes the player: pure-visual avatar with
