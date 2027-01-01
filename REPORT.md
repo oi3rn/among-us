@@ -7,21 +7,64 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.3 beta (2027-01-01, crash-fix redo same version: MapPayload +
-ScreenPayload registration in common init; all 7 payloads audited).
-Fixes Davi's 1.0.2 "n da para jogar" test:
-pure-visual bean avatar (no collision/push/drag, exact sync, vanilla
-skin hidden), reliable bot lobby in the sky ship, no vanilla mobs in
-the ship, domed emergency table, inventory/hotbar action buttons only
-(no carried task items, impostor included), working clickable buttons
-+ non-conflicting keybinds (Z/V/R/U/M/G/H), sabotage button (doors
-remote-close ALL, others physical), 300% smarter bots, meeting tablet
-typing fixed with quick-chat, vastly more room decoration, Shapeshifter
-color-morph reveal (no mouth), third-person kill cutscene. New: ship
-map GUI, mini crewmate pets (/pet), and something new is aboard.
-Updater: cache-busted manifest check with retries/backoff, prompt only
-on stable title screen; Davi installs fixed 1.0.1 manually once via
-Gmail, future updates prompt.
+1.0.4 beta (2027-01-01). Davi feedback addressed: ejection
+animation ("animação de alguém sendo jogado no espaço"), map visual
+overhaul with 28 custom Skeld blocks ("crie blocos para parecer
+mais"), kill cutscene redo ("animação de matar está ruim"),
+inventory icon restyle (each icon resembles its thing), bots that
+listen in meetings ("bots ainda n se importam com oq vc fala"),
+10 new roles, dropship lobby with customization, full match
+settings GUI (persisted), wiki audit of The Skeld
+(https://among-us.fandom.com/pt-br/wiki/The_Skeld).
+Keeps all 1.0.3 fixes: pure-visual bean avatar, vanilla skin hidden,
+bots join, no vanilla mobs, no carried task items, working
+inventory buttons/keybinds, sabotage picker (doors remote ALL,
+others physical), smarter bots, meeting typing, Shapeshifter no
+mouth, map GUI, pets, secret surprise (unspoiled), auto-updater,
+payload registration audit (10 payloads, all in common init).
+
+## Wiki audit (The Skeld) — 1.0.4
+Matched/improved:
+- Cafeteria: beige checkered floor, five blue tables, emergency
+  button on the center table under a glass dome, blue walls with red
+  stripe at the base, huge north window, spawn point, vent.
+- Rooms/adjacency: Medbay+Weapons flanking Cafeteria; Upper Engine /
+  Security / Admin / O2 row; Reactor / Electrical / Storage /
+  Navigation row; Lower Engine / Shields / Communications south.
+  Wide rooms/corridors, signs outside/inside/far wall, sealed sky
+  hull with star-window band, no vanilla mobs/seeds inside.
+- Tasks: Swipe Card (Admin), Clear Asteroids (Weapons), Fuel
+  Engines (Storage -> Upper -> Storage -> Lower), Empty Garbage
+  (Cafeteria -> Storage), Empty Chute (O2 -> Storage), Calibrate
+  Distributor (Electrical), Submit Scan + Inspect Sample (Medbay),
+  Prime Shields, Align Engine Output (both engines), Chart Course +
+  Stabilize Steering (Navigation), Clean O2 Filter, Start Reactor +
+  Unlock Manifolds (Reactor), Download (Weapons) -> Upload (Admin),
+  Fix Wiring route Electrical -> Storage -> Cafeteria, Divert Power
+  Electrical -> accept in Shields.
+- Vents (connected groups): Electrical/Security/Medbay;
+  Admin/Cafeteria/hallway between Shields and Navigation;
+  Weapons/Navigation north; Shields/Navigation south;
+  Upper Engine/Reactor north; Lower Engine/Reactor south.
+  No vents in O2/Communications/Storage (as wiki).
+- Visual tasks: scan beam, asteroids lasers, shields glow, trash
+  chute (setting-gated).
+- Sabotages: lights (Electrical panel), communications (Comms
+  panel), reactor meltdown (Reactor), oxygen keypads in Admin AND
+  O2, doors close ALL remotely from the sabotage button.
+- Room contents: security monitor wall with labeled cameras, admin
+  hologram table + card reader, storage crates blocking the middle,
+  O2 plant tanks, reactor core columns, shield hexagon wall,
+  navigation star window + consoles, electrical wiring wall +
+  hazard stripes, engine blocks, comms antenna.
+Known gaps (feasible later):
+- Map choice is The Skeld / The Skeld (night lighting); no second
+  map geometry (MIRA HQ/Polus) yet.
+- Divert Power accepts only in Shields (wiki: several rooms).
+- Oxygen fix needs one keypad, not both codes.
+- Download only from Weapons (wiki: several rooms).
+- Ghosts still cannot do tasks; one game at a time, single-player
+  focused (bots fill the lobby); bot pathfinding is vanilla nav.
 
 ## Davi's design
 - Practical gameplay like the pig-cooking reference: real 3D hands doing
@@ -54,8 +97,17 @@ Java 25, Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
 Portuguese audit. Graphical client not opened in dev environment —
 Davi's in-game test decides visuals/bot behavior.
 
-## Known limitations (1.0.1)
-- One game at a time, single-player focused (bots fill the lobby).
-- Bot pathfinding relies on vanilla navigation inside the generated ship.
-- Discussion is chat lines; voting via /vote command.
-- Ghosts cannot do tasks in this beta.
+## Known limitations (1.0.4)
+- See wiki audit gaps above.
+- Graphical client not opened in dev environment; Davi's in-game
+  test decides visuals/camera framing/bot behavior.
+
+## 1.0.4 verification
+Gradle build OK; logic tests 150/150 (settings, roles, discussion
+majority-flip/defense simulation, Mayor/Jester, ejection verdicts,
+vent network, kill timing, tooltips, visual tasks, updater, fair
+voting); dedicated server smoke OK (mod loads, Done, clean stop);
+payload audit: 10 payloads all registered in common init before
+receivers; Portuguese audit clean (PT only in accusation parser
+input); jar inspected (28 custom blocks + textures, version 1.0.4).
+Graphical client NOT opened — Davi's test decides visuals.
