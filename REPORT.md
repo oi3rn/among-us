@@ -7,7 +7,18 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.4 beta (2027-01-01). Davi feedback addressed: ejection
+1.0.5 beta (2027-01-01). Direct ability/sabotage buttons (no GUI),
+map HUD overlay, START button + optional lobby settings, impostor
+hotbar order KILL/SABOTAGE/VENT/ABILITY/USE/REPORT/MAP/TABLET,
+Noisemaker removed, 7 new roles (Alchemist/Lookout/Escapist/
+Grenadier/Lovers/Executioner/Arsonist, 22 special), person bot
+names + living lobby (join/leave/ready/chat/hat/color changes),
+realistic meeting chat + improved voting (change vote, tally,
+reporter votes), innocent-ejection/kill-cutscene/kill-anim fixes,
+3D ejection, skin/hat color audit (golden halo), continuous glass
+windows, disco-party surprise at 50% tasks. Graphical client NOT
+opened by Guide; Davi test decides visuals.
+Previous: 1.0.4 beta (2027-01-01). Davi feedback addressed: ejection
 animation ("animação de alguém sendo jogado no espaço"), map visual
 overhaul with 28 custom Skeld blocks ("crie blocos para parecer
 mais"), kill cutscene redo ("animação de matar está ruim"),
