@@ -1,6 +1,20 @@
 # Changelog
 
 ## 1.0.5 (beta) — direct buttons, new roles, realistic lobby
+Quick-fix redo (same version) from Davi's 1.0.5 test:
+- Bots no longer get stuck in walls ("eles estão presos na parede"):
+  bot destinations are safe standing spots beside stations/tables/
+  walls (never inside the solid block), spawns/seats/vent exits are
+  checked safe, bots gently separate so they do not wedge each other
+  in doorways, doorways are re-carved after station props, and a bot
+  inside a solid block or barely moving while navigating is rescued
+  to a safe room-center/nearby spot and re-paths. Idle/task bots are
+  never teleported.
+- Sabotage cooldown is much smaller ("cooldown sabotagem muito
+  grande"): 20 seconds by default (was 180s), for the player and bot
+  impostors, with a new persisted "Sabotage cooldown" match setting
+  (5-60s) in the lobby.
+
 Big update from Davi's 1.0.4 test:
 - GUI like the original + responsive everywhere (meeting tablet,
   lobby, settings, map, abilities): dark tablet, colored crewmate
