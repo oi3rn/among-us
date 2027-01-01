@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.0.6 (beta) — bots move, gamer nicks, task markers
+From Davi's 1.0.5 test notes:
+- Bots no longer stuck/stopped in Security ("todos travados na
+  segurança... eles estão parados"): bots route through doorways
+  (out of their room, across the corridor, into the target room)
+  instead of relying on long-range pathfinding, re-path immediately
+  when a path fails, the Security desk has gaps, and only the two
+  nearest crew bots rush to fix a sabotage — the rest keep doing
+  tasks instead of piling up stopped at one panel.
+- Bot names are GAMER NICKS now ("ninguém põe nome real em jogo"):
+  xXShadowXx, NoobSlayer99, LunaPlayz, BRKiller07... unique every
+  match, color shown separately.
+- No duplicate colors ("tem 2 verdes"): joining/rejoining bots and
+  /color always pick/swap to a color nobody is using; colors are
+  deduped again at match start.
+- Side buttons REMOVED from the HUD ("tire esses botões do lado");
+  HUD panels fit the screen at any GUI scale (no cut-off text).
+- Emergency button can actually be pressed ("n da para apertar o
+  botão"): big red button at hand height, no glass cage, clicking
+  anywhere on the emergency table presses it.
+- New root command /endmatch ends the current match (or closes
+  the lobby) right away.
+- Yellow exclamation marker bobbing above the block of your
+  current task stage ("exclamação amarela em cima do bloco da sua
+  tarefa"), so you know where to click in the room.
+- Rooms much prettier ("salas mais bonitas"): checkered accent
+  floor tiles, red carpet runner to each door, wall banners in the
+  room color, ceiling-light grid; ugly glass-cage props removed.
+- Tasks audited against the Skeld wiki
+  (https://among-us.fandom.com/pt-br/wiki/The_Skeld): Swipe Card
+  (Admin), Clear Asteroids (Weapons), Fuel Engines
+  (Storage->Upper/Lower Engine), Empty Garbage (Cafeteria->Storage),
+  Empty Chute (O2->Storage), Calibrate Distributor + Fix Wiring +
+  Divert Power (Electrical), Submit Scan + Inspect Sample (Medbay),
+  Prime Shields (Shields), Align Engine Output (both Engines),
+  Chart Course + Stabilize Steering (Navigation), Clean O2 Filter
+  (O2), Start Reactor + Unlock Manifolds (Reactor), Download Data
+  (Weapons) -> Upload (Admin), wiring route
+  Electrical->Storage->Cafeteria, divert accept in Shields.
+
+Surprises:
+- NEW: RAINBOW TRAIL — completing a task gives you a rainbow
+  particle trail for 20 seconds.
+- Disco party at 50% crew tasks, golden mini crewmate with crown
+  still hides aboard, visual task effects remain.
+
 ## 1.0.5 (beta) — direct buttons, new roles, realistic lobby
 Quick-fix redo (same version) from Davi's 1.0.5 test:
 - Bots no longer get stuck in walls ("eles estão presos na parede"):
