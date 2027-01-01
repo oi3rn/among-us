@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.0/among-us-1.0.0.jar",
-  "sha256": "6488ab06c2f76db956987ff0c4ace8ab70dd8a2b0b7462ccb5940cb5f18c8957",
-  "notes": "Among Us 1.0.0 beta: lobby, role reveal, intelligent bots, practical tasks, physical sabotage."
+  "version": "1.0.1",
+  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.1/among-us-1.0.1.jar",
+  "sha256": "71861c0bce5cac6e3b72dc0348931fcd4c866228fd337cc6db4d6b4d0d62de12",
+  "notes": "Among Us 1.0.1 beta: roles, interactive tasks, cameras, HUD. Fixes Davi 1.0.0 test bugs."
 }
