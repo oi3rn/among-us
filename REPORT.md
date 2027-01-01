@@ -21,7 +21,7 @@ prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Code map
 - `AmongUsMod.java` registry, items, creative tab, root commands, callbacks.
-- `Game.java` Skeld-like ship (14 signed rooms), lobby, roles, bot
+- `Game.java` wide sky Skeld (14 signed rooms), lobby, roles, bot
   brains, interactive multi-stage tasks, physical sabotage, vents,
   cameras/admin map/vitals, meetings, fair evidence voting, win/cleanup.
 - `BotEntity.java` colored crewmate bot (10 colors/names), poses, body/ghost.
