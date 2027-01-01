@@ -1,5 +1,68 @@
 # Changelog
 
+## 1.0.4 (beta) — ejection, Skeld blocks, lobby, settings, 10 new roles
+Fixes from Davi's 1.0.3 test:
+- Ejection animation after voting: the ejected crewmate is thrown out
+  of the Cafeteria window into space, tumbling past the stars, with
+  "X was ejected" and whether they were The Impostor on screen
+  (respects the confirm-ejects setting), then back to the game.
+  Works for bots and for you (you become a ghost); skip/tie is clean.
+- The map looks like The Skeld now: 28 custom blocks with own
+  textures (paneled walls, checkered cafeteria floor, five blue
+  tables, domed emergency table, consoles/screens, wiring panels,
+  card reader, fuel pump, medbay scanner, reactor core, shield
+  hexagons, O2 plant tanks, navigation star window, security monitor
+  wall, vent grates, hazard stripes, ceiling lights, pipes, crates,
+  door frames, admin hologram table, engines, comms, trash chute).
+  Room layout/adjacency, task locations and vent connections audited
+  against the Skeld wiki (see REPORT.md).
+- Kill animation redone: smooth side-on third-person framing with
+  both beans centered and fully visible, letterbox, wind-up ->
+  strike -> victim reaction/fall -> body with bone -> pause ->
+  smooth camera return. Varied kills: knife strike, neck snap, claw
+  slash (no mouth/tongue/teeth). Bot kills animate visibly too.
+- Inventory items restyled: each icon IS its thing — knife (kill),
+  megaphone (report), hand (use), vent grate, warning sign
+  (sabotage), ship map, tablet, star (ability, role-colored).
+  Colored readable names, tooltips with keybinds, READY vs seconds,
+  greyed cooldown sweep while unavailable.
+- Bots care what you say now: they reply by name on the tablet,
+  agree/disagree with reasons, ask follow-up questions, defend the
+  accused with alibis, and the impostor manipulates the discussion.
+  A clear accusation flips the majority vote; a clear defense saves
+  an accused innocent (simulation-tested). Speaking after voting
+  starts makes bots reconsider.
+- Visual task effects: medbay scan beam, weapons lasers + asteroid
+  bursts, shields hex glow, trash chute dump, divert sparks, chart
+  hologram — for you and for bots (visual-tasks setting).
+
+New:
+- Dropship LOBBY before the match (/start or /lobby): bots join one
+  by one and idle there; customize color, hat, pet, display name and
+  role preference on the lobby computer with a live bean preview;
+  START button with 5s countdown, then teleport to the Cafeteria
+  and role reveal. /quickstart skips the lobby.
+- Match settings GUI in the lobby (saved between sessions, reset
+  button): bot count, impostor count, map (The Skeld / night), kill
+  cooldown, tasks per crewmate, discussion/voting time, emergency
+  cooldown/meetings, player/bot speed, crewmate/impostor vision,
+  confirm ejects, visual tasks, bot special-role chance. Settings
+  actually affect the match.
+- 10 NEW roles (16 special total; you always get one, bots too):
+  Detective (inspect body clues), Viper (dissolve bodies), Phantom
+  (invisible), Jester (win by being ejected), Sheriff (shoot, dies
+  on innocent), Mayor (double vote), Medic (shield/revive once),
+  Spy (vent/camera intel), Hacker (admin map anywhere), Time Lord
+  (extend meeting / undo a kill once). Ability button + HUD
+  cooldown + role reveal + /role forcing for all.
+- Wiki tasks added: Chart Course + Stabilize Steering (Navigation),
+  Divert Power (Electrical -> Shields), Unlock Manifolds (Reactor),
+  Empty Garbage (Cafeteria -> Storage), Empty Chute (O2 -> Storage),
+  fuel both engines, align both engines, wiring route
+  Electrical -> Storage -> Cafeteria, download Weapons -> upload
+  Admin, oxygen panels in Admin AND O2.
+- Something new is still aboard... keep your eyes open. ✨
+
 ## 1.0.3 (beta) — crash fix redo (same version)
 - Fixed client crash on launch: MapPayload and ScreenPayload were
   never registered, so registering their client receivers threw
