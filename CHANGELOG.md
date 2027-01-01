@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.0.7.1 (beta) — bots do tasks, no spinning, readable HUD
+- Bots DO their tasks now (Davi: "bot n tá fazendo tarefa") and no
+  longer spin in circles: the navigation destination is cached per
+  goal instead of recomputed every few ticks (it flipped sides of
+  the station and restarted pathing, so bots circled forever and
+  never counted as arrived). Arrival counts near the standing spot
+  OR the station; re-pathing is rare; a bot en route ~12s without
+  arriving is rescued beside its station. Camera/admin checks can
+  no longer trap a bot away from tasks, and grouping up only
+  happens in real danger. Task work 7-14s with 1-4s pauses, so
+  bots visibly work and the crew progress bar moves.
+- Camera always returns after a cutscene (Davi photo: stuck
+  third-person): watchdog restores camera/yaw/pitch at the end
+  time or 8s max, retriggers do not extend it, and stopping the
+  animation restores it too.
+- End screen layout fixed (Davi photo: winner bean huge over the
+  "Match Ended" title): title and winners row scale to the screen,
+  beans stay below the title/reason and above the footer. Halo is
+  a thick golden ring scaled to the bean (was thin/blue-looking).
+  The golden parade bean is now tiny in the bottom corner instead
+  of flying over the title/text (Davi: "why flying creature").
+- HUD role text wraps in smaller font (Davi photo: "Target:
+  SilentStep — ge..." cut off): role explanation, right-panel
+  lines (target/cooldowns/alerts) and the bottom prompt wrap to
+  multiple lines and are never truncated with "...".
+
+### Surprises
+- 1.0.7.1 surprise: TASK SPARKLE — a green sparkle burst over the
+  station when a bot finishes a task, so you can see the crew
+  working. Golden mini crewmate, disco party, rainbow trail and
+  the tiny corner parade remain.
+
 ## 1.0.7 (beta) — Victory screen, role animations, smarter bots
 - Match end screen like the original Among Us (Davi): dark space
   background, big "Victory" / "Defeat" title, row of the winning
