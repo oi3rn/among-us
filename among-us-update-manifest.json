@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.1/among-us-1.0.1.jar",
-  "sha256": "f50029f3b1c053ecb0083026e6f496f4a71318c73bded5eb202725c542ecb5bb",
-  "notes": "Among Us 1.0.1 beta (redo): auto-updater fixed (prompt never appeared from 1.0.0), roles, interactive tasks, cameras, HUD. Install manually once; future updates prompt."
+  "version": "1.0.2",
+  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.2/among-us-1.0.2.jar",
+  "sha256": "91aac758b4c22a8074dc307b4c106f36ed4a94586877a020f1bed26f00a24c89",
+  "notes": "Among Us 1.0.2 beta: wide sky Skeld, tablet voting, ability buttons, more sabotages, hats, crewmate player."
 }
