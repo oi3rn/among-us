@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
   "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.1/among-us-1.0.1.jar",
-  "sha256": "71861c0bce5cac6e3b72dc0348931fcd4c866228fd337cc6db4d6b4d0d62de12",
-  "notes": "Among Us 1.0.1 beta: roles, interactive tasks, cameras, HUD. Fixes Davi 1.0.0 test bugs."
+  "sha256": "f50029f3b1c053ecb0083026e6f496f4a71318c73bded5eb202725c542ecb5bb",
+  "notes": "Among Us 1.0.1 beta (redo): auto-updater fixed (prompt never appeared from 1.0.0), roles, interactive tasks, cameras, HUD. Install manually once; future updates prompt."
 }
