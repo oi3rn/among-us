@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.4/among-us-1.0.4.jar",
-  "sha256": "165ecb057d4e35bb4c4d682f150142922bc6a72d4a8968410ce0691b5dc65313",
-  "notes": "Among Us 1.0.4 beta: ejection animation, Skeld custom blocks, kill cutscene redo, inventory icons, bots listen in meetings, lobby + match settings, 10 new roles. Something new is aboard."
+  "version": "1.0.5",
+  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.5/among-us-1.0.5.jar",
+  "sha256": "00a8d62f149d8c8b5c4f212c15673e0bebdfff26e26bb04234c3f913cac1ef27",
+  "notes": "Among Us 1.0.5 beta: direct ability/map overlay, START button, new roles (Noisemaker removed), realistic lobby/chat, voting fixed, skins/windows/doorways fixed. Surprise: disco party at 50% tasks!"
 }
