@@ -132,3 +132,6 @@ payload audit: 10 payloads all registered in common init before
 receivers; Portuguese audit clean (PT only in accusation parser
 input); jar inspected (28 custom blocks + textures, version 1.0.4).
 Graphical client NOT opened — Davi's test decides visuals.
+1.0.6 quick-fix redo: first-vote match end, invisible ejection
+and broken windows fixed (see CHANGELOG). LogicTest 208/208.
+Graphical client not opened; Davi's test decides.
