@@ -1,5 +1,54 @@
 # Changelog
 
+## 1.0.7 (beta) — Victory screen, role animations, smarter bots
+- Match end screen like the original Among Us (Davi): dark space
+  background, big "Victory" / "Defeat" title, row of the winning
+  crewmates/impostors with their colors, hats, names and roles
+  (dead winners greyed with a red X, "YOU" marker over the player),
+  impostor reveal line, then a Back to Lobby button (also
+  Enter/Space/Esc, or auto-return after 15s). Title color follows
+  who won: crew blue, impostor red, Jester purple, Arsonist /
+  Executioner orange.
+- Every role ability now has a 3D third-person animation: using a
+  role power plays a letterboxed cutscene of your bean (point /
+  cast / shoot / dance / vanish / pour / check pose per role) with
+  the role name, caption, sounds and particles. All 22 special
+  roles covered; failed uses (cooldown, nobody near) do not animate.
+- Bots much smarter (Davi: "bots still dumb"): suspicion memory
+  that fades slowly while hard evidence lasts, alibi trust (seen
+  doing a visual task / far from the body / grouped with crew),
+  fake-task detection (posing at a visual station with no visual
+  effect), vent witnessing, fleeing to the safest room with crew,
+  camera/admin/vitals reasoning about who was last seen in the
+  fresh body's room, meeting votes weighting hard evidence over
+  talk, and impostor strategy: never kill in front of a witness,
+  situational sabotage (doors trap isolated victims, lights split
+  a grouped crew, reactor/oxygen late game), self-reporting.
+- Meeting tablet fits Davi's GUI scale: compact header/footer/
+  cards on short screens, quick-chat rows only when they fit
+  without overlapping discussion, footer buttons always inside
+  the panel, vote status never drawn over buttons.
+- Rooms prettier: room-color accent stripe around the walls at
+  eye level + trim stripe, floor border ring and center
+  medallion, corner trim columns, ceiling light ring. Doorways
+  and walking paths stay clear.
+- Vent use is visible (Davi): whoever is in a vent stands ON the
+  grate sunk in with the grate open, head peeking out, smoke
+  puffs and creaks; nearby crew notice the occupied vent.
+- Includes the 1.0.6 redo fixes (match no longer ends after the
+  first vote, visible ejection, fixed windows). Bug-fix redos now
+  bump the patch number (1.0.6.1 style) so auto-update picks them
+  up, per Davi.
+
+### Surprises
+- 1.0.7 surprise: a golden mini crewmate with a crown hops across
+  the Victory/Defeat screen in a little victory parade with
+  sparkles, and confetti falls when you win.
+- 1.0.6 surprise: rainbow trail for 20s after completing a task.
+- 1.0.5 surprise: disco party at 50% tasks.
+- 1.0.3 surprise: golden mini crewmate with crown hides aboard.
+
+
 ## 1.0.6 (beta) — bots move, gamer nicks, task markers
 Quick-fix redo (same version) from Davi's 1.0.6 test:
 - Match no longer ends right after the first vote ("partida
