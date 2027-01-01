@@ -1,5 +1,49 @@
 # Changelog
 
+## 1.0.2 (beta) — wide Skeld, tablet voting, hats, sabotages
+Fixes from Davi's 1.0.1 test:
+- Ship rebuilt wide and faithful to The Skeld (1.6x scale, 5-7 block
+  corridors, spacious rooms, correct adjacency, 7-high ceilings, clean
+  quartz panels, accent stripes, pillars, star windows, pipes, floor
+  markings, patterned floors). Ship floats sealed in the sky (y=200,
+  iron hull, window band) — no grass/seeds inside.
+- Security rebuilt: dark room, labeled monitor wall, desk, chair,
+  camera props, recording light, server racks.
+- Task stations are detailed props, not glowing blocks: wiring panel,
+  card reader, fuel pump, scanner bed+ring, terminals, reactor core,
+  asteroid cannon, shield hexagons, admin hologram, vent grates.
+- Bots no longer always skip: discussion accusations (typed on the
+  tablet) influence suspicion/votes; impostor pushes discussed
+  innocents; skip only with truly no information.
+- Player ALWAYS gets a special role (crew special or Shapeshifter),
+  bots get roles too. /role forcing still works.
+- HUD compact, scaled, truncated, collapsible with H; task text never
+  leaves the screen.
+- Nothing in a match uses chat: discussion/voting on the meeting
+  tablet, alerts via HUD/captions/buttons. Typed chat in a match is
+  routed to the tablet and never broadcast.
+
+New:
+- Meeting tablet GUI: click player/bot cards, confirm vote, skip,
+  discussion panel + typeable accusations, timer, results reveal.
+  Player holds the tablet with both hands.
+- Ability buttons GUI (G) + on-screen button hints + keybinds
+  (Q kill, R report, E use, F vent): Shapeshifter color picker,
+  sabotage picker.
+- More physical sabotages: lock doors (Security), communications
+  (scrambled task list, cameras/admin offline), reactor meltdown and
+  oxygen with alarms/timers, seismic stabilizer. Choose in the GUI,
+  then go do it at the panel with your hands. Bots sabotage and fix.
+- Hats for bots and player (/hat party|cap|antenna|halo|crown|flower)
+  and lobby color choice (/color).
+- You are a crewmate too: colored bean body with visor/backpack/hat
+  in third person and on the tablet; first-person hands match your
+  color; Shapeshifter changes your model color.
+
+Verified: gradle build, logic tests 60/60 (voting influence, always
+special role, fair voting, updater), dedicated server smoke.
+Graphical client NOT opened — Davi's test decides visuals.
+
 ## 1.0.1 (beta) — roles, interactive tasks, cameras
 Redo (same version number, 2027-01-01): auto-updater fixed. From 1.0.0
 the update prompt never appeared for Davi. Causes in the old code: it
