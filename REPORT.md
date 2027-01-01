@@ -7,7 +7,7 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.1 beta (2027-01-01). Roles, interactive multi-stage tasks, cameras/admin map, HUD GUI; fixes all Davi 1.0.0 test bugs (see REGRESSION.md).
+1.0.1 beta (2027-01-01, redone same day with fixed auto-updater). Roles, interactive multi-stage tasks, cameras/admin map, HUD GUI; fixes all Davi 1.0.0 test bugs (see REGRESSION.md). Updater: cache-busted manifest check with retries/backoff, prompt only on stable title screen with no loading overlay, re-ask if prompt replaced unanswered, volatile cross-thread state, config URL migration, failures logged. The 1.0.0 updater never showed the prompt, so Davi installs fixed 1.0.1 manually once via Gmail; future updates prompt.
 
 ## Davi's design
 - Practical gameplay like the pig-cooking reference: real 3D hands doing
@@ -31,7 +31,8 @@ prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 - Client: `BotModel/BotRenderer` crewmate model; `HandsAnim` distinct
   real 3D first-person animations holding the correct item, HUD GUI
   (role/tasks/progress/cooldowns/prompts), role reveal animation;
-  `update/` auto-updater.
+  `update/` auto-updater; pure `update/UpdateLogic.java` (main source
+  set) holds version/manifest/prompt-decision logic, unit tested.
 
 ## Build/test
 Java 25, Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
