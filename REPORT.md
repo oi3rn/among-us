@@ -152,3 +152,6 @@ Graphical client NOT opened — Davi's test decides visuals.
 1.0.6 quick-fix redo: first-vote match end, invisible ejection
 and broken windows fixed (see CHANGELOG). LogicTest 208/208.
 Graphical client not opened; Davi's test decides.
+
+## 1.0.7.1
+Bots do tasks/no spinning (cached nav destination, arrival radius, rare re-path, stuck rescue, check timeout, danger-only grouping, 7-14s work). Camera watchdog restores after cutscene. End screen beans below title, golden halo, tiny corner parade. HUD role/target/prompt text wraps small, never truncated. Surprise: task sparkle when a bot finishes a task. Graphical client NOT opened; Davi test decides.
