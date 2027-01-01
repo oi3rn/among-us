@@ -7,7 +7,19 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.1 beta (2027-01-01, redone same day with fixed auto-updater). Roles, interactive multi-stage tasks, cameras/admin map, HUD GUI; fixes all Davi 1.0.0 test bugs (see REGRESSION.md). Updater: cache-busted manifest check with retries/backoff, prompt only on stable title screen with no loading overlay, re-ask if prompt replaced unanswered, volatile cross-thread state, config URL migration, failures logged. The 1.0.0 updater never showed the prompt, so Davi installs fixed 1.0.1 manually once via Gmail; future updates prompt.
+1.0.3 beta (2027-01-01). Fixes Davi's 1.0.2 "n da para jogar" test:
+pure-visual bean avatar (no collision/push/drag, exact sync, vanilla
+skin hidden), reliable bot lobby in the sky ship, no vanilla mobs in
+the ship, domed emergency table, inventory/hotbar action buttons only
+(no carried task items, impostor included), working clickable buttons
++ non-conflicting keybinds (Z/V/R/U/M/G/H), sabotage button (doors
+remote-close ALL, others physical), 300% smarter bots, meeting tablet
+typing fixed with quick-chat, vastly more room decoration, Shapeshifter
+color-morph reveal (no mouth), third-person kill cutscene. New: ship
+map GUI, mini crewmate pets (/pet), and something new is aboard.
+Updater: cache-busted manifest check with retries/backoff, prompt only
+on stable title screen; Davi installs fixed 1.0.1 manually once via
+Gmail, future updates prompt.
 
 ## Davi's design
 - Practical gameplay like the pig-cooking reference: real 3D hands doing
