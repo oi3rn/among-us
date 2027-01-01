@@ -7,7 +7,7 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.0 beta (2027-01-01). First release.
+1.0.1 beta (2027-01-01). Roles, interactive multi-stage tasks, cameras/admin map, HUD GUI; fixes all Davi 1.0.0 test bugs (see REGRESSION.md).
 
 ## Davi's design
 - Practical gameplay like the pig-cooking reference: real 3D hands doing
@@ -21,13 +21,16 @@ prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Code map
 - `AmongUsMod.java` registry, items, creative tab, root commands, callbacks.
-- `Game.java` ship generation, lobby, bot brains, tasks, sabotage,
-  meetings/discussion/voting, win conditions.
+- `Game.java` Skeld-like ship (14 signed rooms), lobby, roles, bot
+  brains, interactive multi-stage tasks, physical sabotage, vents,
+  cameras/admin map/vitals, meetings, fair evidence voting, win/cleanup.
 - `BotEntity.java` colored crewmate bot (10 colors/names), poses, body/ghost.
-- `Logic.java` pure vote tally / win / suspicion (unit tested).
+- `Logic.java` pure vote tally / fair crewmate vote / win / pacing /
+  body-report and timing rules (unit tested, incl. voting simulation).
 - `Payloads.java` anim + HUD payloads.
-- Client: `BotModel/BotRenderer` crewmate model; `HandsAnim` real 3D
-  first-person task/sabotage animations + task HUD + role reveal;
+- Client: `BotModel/BotRenderer` crewmate model; `HandsAnim` distinct
+  real 3D first-person animations holding the correct item, HUD GUI
+  (role/tasks/progress/cooldowns/prompts), role reveal animation;
   `update/` auto-updater.
 
 ## Build/test
@@ -36,7 +39,7 @@ Java 25, Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
 Portuguese audit. Graphical client not opened in dev environment —
 Davi's in-game test decides visuals/bot behavior.
 
-## Known limitations (1.0.0)
+## Known limitations (1.0.1)
 - One game at a time, single-player focused (bots fill the lobby).
 - Bot pathfinding relies on vanilla navigation inside the generated ship.
 - Discussion is chat lines; voting via /vote command.
