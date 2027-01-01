@@ -7,7 +7,9 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.3 beta (2027-01-01). Fixes Davi's 1.0.2 "n da para jogar" test:
+1.0.3 beta (2027-01-01, crash-fix redo same version: MapPayload +
+ScreenPayload registration in common init; all 7 payloads audited).
+Fixes Davi's 1.0.2 "n da para jogar" test:
 pure-visual bean avatar (no collision/push/drag, exact sync, vanilla
 skin hidden), reliable bot lobby in the sky ship, no vanilla mobs in
 the ship, domed emergency table, inventory/hotbar action buttons only
