@@ -1,6 +1,29 @@
 # Changelog
 
 ## 1.0.6 (beta) — bots move, gamer nicks, task markers
+Quick-fix redo (same version) from Davi's 1.0.6 test:
+- Match no longer ends right after the first vote ("partida
+  acabando assim que acaba primeira votacao"): post-vote decision
+  is centralized (Logic.postVoteWinner), counts are taken after
+  the ejection, neutrals (Jester/Executioner/Arsonist/Lovers)
+  count against impostor parity instead of being excluded, and
+  win checks only run during play — never during the meeting or
+  ejection cutscene. Skip/tie, innocent, Lovers and Arsonist
+  ejections always continue; only Jester ejected, the
+  Executioner player's exact target, every impostor gone, or
+  true parity ends the match.
+- Ejection is VISIBLE now ("n da para ver quando alguem e
+  ejetado"): the ejected bean tumbles slowly across the
+  Cafeteria in front of the watching player (glowing, nameplate
+  on), instead of spawning outside the hull hidden behind the
+  wall; big bean icon + verdict on screen; camera no longer
+  fights a per-tick teleport.
+- Windows fixed ("a janela tem que arrumar"): Cafeteria and
+  Navigation windows are ONE glass layer with a clean frame and
+  a dark starfield + planet behind them. Before, glass sat in
+  front of a solid wall plus a second glass hull layer, so the
+  window showed wall/iron grid instead of space.
+
 From Davi's 1.0.5 test notes:
 - Bots no longer stuck/stopped in Security ("todos travados na
   segurança... eles estão parados"): bots route through doorways
