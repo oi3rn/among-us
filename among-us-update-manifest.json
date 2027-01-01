@@ -1,6 +1,6 @@
 {
   "version": "1.0.6",
   "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.6/among-us-1.0.6.jar",
-  "sha256": "ae772ea422cd51d2a8636e384e0f6f6ff363884e5da4e349b4cb52aa8a5103b6",
-  "notes": "Among Us 1.0.6 beta: bots move through doors, gamer nicks, unique colors, task markers, /endmatch. Surprise: rainbow trail!"
+  "sha256": "47d0ac7f30e922a8397cf637e57269cf3b5f1d0fa9bafcbbda8ae416c69c38bf",
+  "notes": "Among Us 1.0.6 beta redo: first vote no longer ends match, ejection visible, windows fixed. Surprise: rainbow trail!"
 }
