@@ -7,7 +7,24 @@ https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.j
 prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
 
 ## Current version
-1.0.6 beta (2027-01-01). Doorway bot routing + nearest-2 sabotage
+1.0.7 beta (2027-01-01). Original-style Victory/Defeat end screen
+(title color by winner: crew blue, impostor red, Jester purple,
+Arsonist/Executioner orange; winners row with colors/hats/names/
+roles; back to lobby), 3D third-person animation cutscene for
+every one of the 22 special role abilities, much smarter bots
+(suspicion decay + alibi trust, fake-task/vent detection, safest-
+room fleeing, camera/admin/vitals reasoning, evidence-weighted
+meeting votes, impostor kill discipline + situational sabotage +
+self-report), meeting tablet fitted to small GUI scales (compact
+chrome, quick-chat only when it fits, footer always inside),
+prettier rooms (accent wall stripe, floor border/medallion,
+corner trim, light ring), visible vent use (bean sunk into the
+open grate, smoke/creaks, crew notice). Surprise: golden crowned
+mini crewmate victory parade + confetti on the end screen.
+Manual javac main+client+test OK, LogicTest 228/228 PASS, payload
+audit 11/11 registered, English audit clean; graphical client NOT
+opened — Davi's test decides visuals/GUI fit/bot behavior.
+Previous: 1.0.6 beta (2027-01-01). Doorway bot routing + nearest-2 sabotage
 fixers (Security pile-up fix), gamer-nick bot names, unique colors,
 no HUD side buttons, pressable emergency table, /endmatch, yellow
 exclamation task markers, prettier rooms, wiki-audited tasks,
