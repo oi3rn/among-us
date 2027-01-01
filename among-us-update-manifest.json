@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.3/among-us-1.0.3.jar",
-  "sha256": "4b54bffbc30c9c97797bd18c589d0b3b4fe12cc42ad810951b502d0d1c55a96a",
-  "notes": "Among Us 1.0.3 beta (crash fix): buttons in inventory, ship map, pets, smarter bots, kill cutscene. Something new is aboard."
+  "version": "1.0.4",
+  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.4/among-us-1.0.4.jar",
+  "sha256": "165ecb057d4e35bb4c4d682f150142922bc6a72d4a8968410ce0691b5dc65313",
+  "notes": "Among Us 1.0.4 beta: ejection animation, Skeld custom blocks, kill cutscene redo, inventory icons, bots listen in meetings, lobby + match settings, 10 new roles. Something new is aboard."
 }
