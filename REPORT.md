@@ -1,0 +1,43 @@
+# Among Us — project report (anti-lose-the-project)
+
+Creator: oi3rn. Beta. English. Root commands only.
+Repo: https://github.com/oi3rn/among-us (releases + fixed update manifest
+`among-us-update-manifest.json` in repo root; updater checks
+https://raw.githubusercontent.com/oi3rn/among-us/main/among-us-update-manifest.json,
+prompts before download, SHA-256 verify, stages .novo, swaps on shutdown).
+
+## Current version
+1.0.0 beta (2027-01-01). First release.
+
+## Davi's design
+- Practical gameplay like the pig-cooking reference: real 3D hands doing
+  things. Not tycoon. Not Shadow (kept separate in oi3rn/shadow).
+- Full flow: spawn in spaceship cafeteria, bot players join one by one,
+  roles assigned and revealed like Among Us, tasks assigned, game starts.
+- Intelligent bots for solo testing: crewmates do tasks/report/discuss/
+  vote with reasoning; impostor fakes, sabotages physically (walks to
+  Electrical, cuts wires), vents, kills isolated, flees.
+- Every update must add something new.
+
+## Code map
+- `AmongUsMod.java` registry, items, creative tab, root commands, callbacks.
+- `Game.java` ship generation, lobby, bot brains, tasks, sabotage,
+  meetings/discussion/voting, win conditions.
+- `BotEntity.java` colored crewmate bot (10 colors/names), poses, body/ghost.
+- `Logic.java` pure vote tally / win / suspicion (unit tested).
+- `Payloads.java` anim + HUD payloads.
+- Client: `BotModel/BotRenderer` crewmate model; `HandsAnim` real 3D
+  first-person task/sabotage animations + task HUD + role reveal;
+  `update/` auto-updater.
+
+## Build/test
+Java 25, Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
+`gradle build`, dedicated server smoke, logic tests, jar inspection,
+Portuguese audit. Graphical client not opened in dev environment —
+Davi's in-game test decides visuals/bot behavior.
+
+## Known limitations (1.0.0)
+- One game at a time, single-player focused (bots fill the lobby).
+- Bot pathfinding relies on vanilla navigation inside the generated ship.
+- Discussion is chat lines; voting via /vote command.
+- Ghosts cannot do tasks in this beta.
