@@ -16,8 +16,12 @@ names + living lobby (join/leave/ready/chat/hat/color changes),
 realistic meeting chat + improved voting (change vote, tally,
 reporter votes), innocent-ejection/kill-cutscene/kill-anim fixes,
 3D ejection, skin/hat color audit (golden halo), continuous glass
-windows, disco-party surprise at 50% tasks. Graphical client NOT
-opened by Guide; Davi test decides visuals.
+windows, disco-party surprise at 50% tasks. Quick-fix redo (same
+1.0.5): bots stuck in walls fixed with safe standing destinations/
+spawns/seats/vent exits, separation, doorway re-carve and unstuck
+rescue; sabotage cooldown 20s default (was 180s) + persisted lobby
+setting. Graphical client NOT opened by Guide; Davi test decides
+visuals/bot movement.
 Previous: 1.0.4 beta (2027-01-01). Davi feedback addressed: ejection
 animation ("animação de alguém sendo jogado no espaço"), map visual
 overhaul with 28 custom Skeld blocks ("crie blocos para parecer
