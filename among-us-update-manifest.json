@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.5/among-us-1.0.5.jar",
-  "sha256": "cd62451e7c8c30a0501e2514970cb18a9c6f23ffa41555696499fbe19cb1067a",
-  "notes": "Among Us 1.0.5 beta quick-fix redo: bots no longer stuck in walls, sabotage cooldown 20s default. Surprise: disco party at 50% tasks!"
+  "version": "1.0.6",
+  "jarUrl": "https://github.com/oi3rn/among-us/releases/download/v1.0.6/among-us-1.0.6.jar",
+  "sha256": "ae772ea422cd51d2a8636e384e0f6f6ff363884e5da4e349b4cb52aa8a5103b6",
+  "notes": "Among Us 1.0.6 beta: bots move through doors, gamer nicks, unique colors, task markers, /endmatch. Surprise: rainbow trail!"
 }
